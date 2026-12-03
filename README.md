@@ -24,7 +24,7 @@ then counts down, and the waveform is checked in simulation.
 4. Final layout exported as GDSII
 
 ## Results
-![Final layout](screenshots/innovus_layout.png)
+![Final layout](innovus_layout.png.png)
 Final placed and routed layout in Cadence Innovus.
 
 ![Clock tree](screenshots/clock_tree.png)
