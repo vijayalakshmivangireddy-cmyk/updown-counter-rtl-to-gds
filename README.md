@@ -27,7 +27,7 @@ then counts down, and the waveform is checked in simulation.
 ![Final layout](innovus_layout.png.png)
 Final placed and routed layout in Cadence Innovus.
 
-![Clock tree](screenshots/clock_tree.png)
+![Clock tree](clock_tree.png.png)
 Clock tree driving the 8 flip-flops.
 
 ## Tools
